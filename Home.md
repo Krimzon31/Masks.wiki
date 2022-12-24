@@ -1,1 +1,1 @@
-Welcome to the Masks wiki!
+Добро пожаловать в Wiki документацию приложения Masks
